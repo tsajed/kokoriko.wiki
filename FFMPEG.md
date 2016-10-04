@@ -10,7 +10,8 @@ We are interested in two things:
 input=example.wav
 mono=1                          # only 1 channel needed for mono
 rate=22400                      # given in Hertz
-output=example.mono.22400.wav   
+output=example.mono.22400.wav
+
 ffmpeg -i $input        \
        -channels $mono  \
        -rate $rate      \
