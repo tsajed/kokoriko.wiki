@@ -1,3 +1,37 @@
+# Surveys
+
+Anguera, Xavier, et al. "Speaker diarization: A review of recent research." IEEE Transactions on Audio, Speech, and Language Processing 20.2 (2012): 356-370.
+
+```bibtex
+@article{anguera2012speaker,
+  title={Speaker diarization: A review of recent research},
+  author={Anguera, Xavier and Bozonnet, Simon and Evans, Nicholas and Fredouille, Corinne and Friedland, Gerald and Vinyals, Oriol},
+  journal={IEEE Transactions on Audio, Speech, and Language Processing},
+  volume={20},
+  number={2},
+  pages={356--370},
+  year={2012},
+  publisher={IEEE}
+}
+```
+
+Moattar, Mohammad H., and Mohammad M. Homayounpour. "A review on speaker diarization systems and approaches." Speech Communication 54.10 (2012): 1065-1103.
+
+```bibtex
+@article{moattar2012review,
+  title={A review on speaker diarization systems and approaches},
+  author={Moattar, Mohammad H and Homayounpour, Mohammad M},
+  journal={Speech Communication},
+  volume={54},
+  number={10},
+  pages={1065--1103},
+  year={2012},
+  publisher={Elsevier}
+}
+```
+
+# Others
+
 Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "Imagenet classification with deep convolutional neural networks." Advances in neural information processing systems. 2012.
 
 ```bibtex
@@ -183,20 +217,7 @@ Sutskever, Ilya. Training recurrent neural networks. Diss. University of Toronto
 }
 ```
 
-Anguera, Xavier, et al. "Speaker diarization: A review of recent research." IEEE Transactions on Audio, Speech, and Language Processing 20.2 (2012): 356-370.
 
-```bibtex
-@article{anguera2012speaker,
-  title={Speaker diarization: A review of recent research},
-  author={Anguera, Xavier and Bozonnet, Simon and Evans, Nicholas and Fredouille, Corinne and Friedland, Gerald and Vinyals, Oriol},
-  journal={IEEE Transactions on Audio, Speech, and Language Processing},
-  volume={20},
-  number={2},
-  pages={356--370},
-  year={2012},
-  publisher={IEEE}
-}
-```
 
 Shriberg, Elizabeth, Andreas Stolcke, and Don Baron. "Observations on overlap: findings and implications for automatic processing of multi-party conversation." INTERSPEECH. 2001.
 
