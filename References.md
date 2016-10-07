@@ -126,5 +126,138 @@ Jančovič, Peter, and Münevver Köküer. "Automatic detection and recognition 
 }
 ```
 
+Sak, Haşim, et al. "Fast and accurate recurrent neural network acoustic models for speech recognition." arXiv preprint arXiv:1507.06947 (2015).
+
 ```bibtex
+@article{DBLP:journals/corr/SakSRB15,
+  author    = {Hasim Sak and
+               Andrew W. Senior and
+               Kanishka Rao and
+               Fran{\c{c}}oise Beaufays},
+  title     = {Fast and Accurate Recurrent Neural Network Acoustic Models for Speech
+               Recognition},
+  journal   = {CoRR},
+  volume    = {abs/1507.06947},
+  year      = {2015},
+  url       = {http://arxiv.org/abs/1507.06947},
+  timestamp = {Sun, 02 Aug 2015 18:42:02 +0200},
+  biburl    = {http://dblp.uni-trier.de/rec/bib/journals/corr/SakSRB15},
+  bibsource = {dblp computer science bibliography, http://dblp.org}
+}
 ```
+
+Kingsbury, Brian. "Lattice-based optimization of sequence classification criteria for neural-network acoustic modeling." 2009 IEEE International Conference on Acoustics, Speech and Signal Processing. IEEE, 2009.
+
+```bibtex
+@inproceedings{kingsbury2009lattice,
+  title={Lattice-based optimization of sequence classification criteria for neural-network acoustic modeling},
+  author={Kingsbury, Brian},
+  booktitle={2009 IEEE International Conference on Acoustics, Speech and Signal Processing},
+  pages={3761--3764},
+  year={2009},
+  organization={IEEE}
+}
+```
+
+Graves, Alex, et al. "Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks." Proceedings of the 23rd international conference on Machine learning. ACM, 2006.
+
+```bibtex
+@inproceedings{graves2006connectionist,
+  title={Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks},
+  author={Graves, Alex and Fern{\'a}ndez, Santiago and Gomez, Faustino and Schmidhuber, J{\"u}rgen},
+  booktitle={Proceedings of the 23rd international conference on Machine learning},
+  pages={369--376},
+  year={2006},
+  organization={ACM}
+}
+```
+
+Sutskever, Ilya. Training recurrent neural networks. Diss. University of Toronto, 2013.
+
+```bibtex
+@phdthesis{sutskever2013training,
+  title={Training recurrent neural networks},
+  author={Sutskever, Ilya},
+  year={2013},
+  school={University of Toronto}
+}
+```
+
+Anguera, Xavier, et al. "Speaker diarization: A review of recent research." IEEE Transactions on Audio, Speech, and Language Processing 20.2 (2012): 356-370.
+
+```bibtex
+@article{anguera2012speaker,
+  title={Speaker diarization: A review of recent research},
+  author={Anguera, Xavier and Bozonnet, Simon and Evans, Nicholas and Fredouille, Corinne and Friedland, Gerald and Vinyals, Oriol},
+  journal={IEEE Transactions on Audio, Speech, and Language Processing},
+  volume={20},
+  number={2},
+  pages={356--370},
+  year={2012},
+  publisher={IEEE}
+}
+```
+
+Shriberg, Elizabeth, Andreas Stolcke, and Don Baron. "Observations on overlap: findings and implications for automatic processing of multi-party conversation." INTERSPEECH. 2001.
+
+```bibtex
+@inproceedings{shriberg2001observations,
+  title={Observations on overlap: findings and implications for automatic processing of multi-party conversation.},
+  author={Shriberg, Elizabeth and Stolcke, Andreas and Baron, Don},
+  booktitle={INTERSPEECH},
+  pages={1359--1362},
+  year={2001}
+}
+```
+
+Cetin, Ozgür, and Elizabeth Shriberg. "Speaker overlaps and ASR errors in meetings: Effects before, during, and after the overlap." 2006 IEEE International Conference on Acoustics Speech and Signal Processing Proceedings. Vol. 1. IEEE, 2006.
+
+```bibtex
+@inproceedings{cetin2006speaker,
+  title={Speaker overlaps and ASR errors in meetings: Effects before, during, and after the overlap},
+  author={Cetin, Ozg{\"u}r and Shriberg, Elizabeth},
+  booktitle={2006 IEEE International Conference on Acoustics Speech and Signal Processing Proceedings},
+  volume={1},
+  pages={I--I},
+  year={2006},
+  organization={IEEE}
+}
+```
+
+Boakye, Kofi, et al. "Overlapped speech detection for improved speaker diarization in multiparty meetings." 2008 IEEE International Conference on Acoustics, Speech and Signal Processing. IEEE, 2008.
+
+```bibtex
+@inproceedings{boakye2008overlapped,
+  title={Overlapped speech detection for improved speaker diarization in multiparty meetings},
+  author={Boakye, Kofi and Trueba-Hornero, Beatriz and Vinyals, Oriol and Friedland, Gerald},
+  booktitle={2008 IEEE International Conference on Acoustics, Speech and Signal Processing},
+  pages={4353--4356},
+  year={2008},
+  organization={IEEE}
+}
+```
+
+Boakye, Kofi Agyeman. Audio segmentation for meetings speech processing. ProQuest, 2008.
+
+```bibtex
+@book{boakye2008audio,
+  title={Audio segmentation for meetings speech processing},
+  author={Boakye, Kofi Agyeman},
+  year={2008},
+  publisher={ProQuest}
+}
+```
+
+Otterson, Scott, and Mari Ostendorf. "Efficient use of overlap information in speaker diarization." Automatic Speech Recognition & Understanding, 2007. ASRU. IEEE Workshop on. IEEE, 2007.
+
+```bibtex
+@inproceedings{otterson2007efficient,
+  title={Efficient use of overlap information in speaker diarization},
+  author={Otterson, Scott and Ostendorf, Mari},
+  booktitle={Automatic Speech Recognition \& Understanding, 2007. ASRU. IEEE Workshop on},
+  pages={683--686},
+  year={2007},
+  organization={IEEE}
+}
+```
+
