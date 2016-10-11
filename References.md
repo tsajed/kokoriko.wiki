@@ -30,6 +30,19 @@ Moattar, Mohammad H., and Mohammad M. Homayounpour. "A review on speaker diariza
 }
 ```
 
+# Overlap
+Cakir, Emre, et al. "Polyphonic sound event detection using multi label deep neural networks." 2015 international joint conference on neural networks (IJCNN). IEEE, 2015.
+```bibtex
+@inproceedings{cakir2015polyphonic,
+  title={Polyphonic sound event detection using multi label deep neural networks},
+  author={Cakir, Emre and Heittola, Toni and Huttunen, Heikki and Virtanen, Tuomas},
+  booktitle={2015 international joint conference on neural networks (IJCNN)},
+  pages={1--7},
+  year={2015},
+  organization={IEEE}
+}
+```
+
 # Others
 
 Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "Imagenet classification with deep convolutional neural networks." Advances in neural information processing systems. 2012.
