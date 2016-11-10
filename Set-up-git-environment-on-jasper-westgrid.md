@@ -35,5 +35,4 @@
 ## Add git-lfs directory to your path by editing the .bashrc file
 `export PATH="/home/user/git-lfs-1.4.4:$PATH`
 
-### Make sure you load your bashrc using source everytime you log in 
-### Now you can clone vadims secret code and see if its downloading all data
+### Make sure you load your bashrc using source everytime you log in.  Now you can clone vadims secret code and see if its downloading all data. Make sure you use 'screen' or a different software before you git clone so that you can exit the screen and the job will run in background
