@@ -12,8 +12,27 @@
 `./configure --prefix=/home/user`
 
 `make all doc`
+
 `make`
+
 `make install`
+
+## Add git directory path to your .bashrc
+`vim ~/.bashrc`
+
+`export PATH="/home/user/git:$PATH"`
+
+`source ~/.bashrc`
 
 ## Download git-lfs from source code
 `https://github.com/github/git-lfs/releases/download/v1.4.4/git-lfs-darwin-amd64-1.4.4.tar.gz`
+
+## Go to git-lfs folder and install
+`./install.sh`
+
+### If permission problem, go to install.sh file and edit the $prefix initialization to /home/user
+
+## Add git-lfs directory to your path by editing the .bashrc file
+`export PATH="/home/user/git-lfs-1.4.4:$PATH`
+
+### Make sure you load your bashrc using source everytime you log in 
