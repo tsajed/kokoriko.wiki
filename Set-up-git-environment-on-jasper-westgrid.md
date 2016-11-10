@@ -27,7 +27,8 @@
 `source ~/.bashrc`
 
 ## Download git-lfs from source code
-`https://github.com/github/git-lfs/releases/download/v1.4.4/git-lfs-darwin-amd64-1.4.4.tar.gz`
+`wget https://github.com/github/git-lfs/releases/download/v1.4.4/git-lfs-linux-amd64-1.4.4.tar.gz`
+`tar -xvf git-lfs-linux-amd64-1.4.4.tar.gz`
 
 ## Go to git-lfs folder and install
 `./install.sh`
