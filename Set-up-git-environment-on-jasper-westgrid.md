@@ -11,7 +11,7 @@
 ./configure --prefix=/home/user
 make all doc
 make
-make install'
+make install`
 
 ## Download git-lfs from source code
 `https://github.com/github/git-lfs/releases/download/v1.4.4/git-lfs-darwin-amd64-1.4.4.tar.gz`
