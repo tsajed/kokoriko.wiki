@@ -7,6 +7,8 @@
 `git clone git://git.kernel.org/pub/scm/git/git.git`
 
 ## Configure and install git on your user
+`cd git`
+
 `make configure`
 
 `./configure --prefix=/home/user`
