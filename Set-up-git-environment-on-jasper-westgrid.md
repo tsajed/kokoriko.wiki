@@ -1,0 +1,17 @@
+# Idea  : Use user git and user git-lfs in order to push and pull large files easily to any git repository
+
+## Use existing git to clone from git source
+`module load application/git/1.7.10.1`
+
+## Download git from source code
+`git clone git://git.kernel.org/pub/scm/git/git.git`
+
+## Configure and install git on your user
+`make configure
+./configure --prefix=/home/user
+make all doc
+make
+make install'
+
+## Download git-lfs from source code
+`https://github.com/github/git-lfs/releases/download/v1.4.4/git-lfs-darwin-amd64-1.4.4.tar.gz`
