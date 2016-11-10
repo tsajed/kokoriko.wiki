@@ -36,3 +36,4 @@
 `export PATH="/home/user/git-lfs-1.4.4:$PATH`
 
 ### Make sure you load your bashrc using source everytime you log in 
+### Now you can clone vadims secret code and see if its downloading all data
