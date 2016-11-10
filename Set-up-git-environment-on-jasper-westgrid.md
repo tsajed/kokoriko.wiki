@@ -7,11 +7,11 @@
 `git clone git://git.kernel.org/pub/scm/git/git.git`
 
 ## Configure and install git on your user
-`make configure
-./configure --prefix=/home/user
-make all doc
-make
-make install`
+`make configure`
+`./configure --prefix=/home/user`
+`make all doc`
+`make`
+`make install`
 
 ## Download git-lfs from source code
 `https://github.com/github/git-lfs/releases/download/v1.4.4/git-lfs-darwin-amd64-1.4.4.tar.gz`
