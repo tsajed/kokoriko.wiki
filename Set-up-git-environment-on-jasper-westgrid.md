@@ -8,7 +8,9 @@
 
 ## Configure and install git on your user
 `make configure`
+
 `./configure --prefix=/home/user`
+
 `make all doc`
 `make`
 `make install`
