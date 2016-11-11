@@ -3,7 +3,7 @@
 ## If there's only 1 GPU, change code in batchEpoch.m : 
 `gpuIndex = temp.ID;` -> `gpuIndex = 1;`
 
-## Now you have to compile matconvnet in your machine
+## Now you have to compile matconvnet in your machine, if you have NVIDIA GPU
 `cd matconvnet-1.0-beta20`
 
 `cd matlab`
