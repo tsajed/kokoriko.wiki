@@ -1,5 +1,5 @@
 ```bash
-cd /path/to/kokoriko
+cd /path/to/vadims-secret-code
 matlab
 ```
 
