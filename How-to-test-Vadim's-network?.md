@@ -13,6 +13,6 @@ cd matconvnet-1.0-beta20
 compile
 cd ..
 load /path/to/vadims/network.mat
-net - vl_simplenn_tidy(var)
+net = vl_simplenn_tidy(var)
 feedSpectrogramIntoNetwork(net, '/path/to/private-kokoriko/images', 'path/to/private-kokoriko/overlay.xml')
 ```
